@@ -1,15 +1,11 @@
 #!/bin/bash
 # Descrip : PushClient Service Management Process Script.
-# Date    : 2019-01-09 15:29:33
-# Author  : beytagh.stark (beytagh.stark@gmail.com)
-# Link    : https://beytagh-stark.github.io/
-# Version : Ver 1.0
 
 PATH=/sbin:/bin:/usr/sbin:/usr/bin
 
 # PushClient launch environment variable
-PushHome="/data/servers/EasyCasino/sport/"
-PushClient="/data/servers/EasyCasino/sport/PushClient.exe"
+PushHome="/data/servers/"
+PushClient="/data/servers/PushClient.exe"
 MonoExec="/usr/bin/mono"
 PushName=PushClient.exe
 NohupExec="/usr/bin/nohup"
